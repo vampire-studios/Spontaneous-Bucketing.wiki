@@ -8,6 +8,6 @@
 
 You need to add a Translation key for your fluid "block.**namespace**.**path**".
 
-You will also need to add a texture at "assets/**namespace**/texture/item/buckets/vanilla/**path**.png"
+You will also need to add a texture at "assets/**namespace**/texture/item/buckets/vanilla/**path**.png". Examples : [here](https://github.com/vampire-studios/Spontaneous-Bucketing/tree/master/src/main/resources/assets/minecraft/textures/item/buckets/vanilla)
 
 That's all of your bucket act like a vanilla one.
